@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pen Fight</title>
+<meta name="theme-color" content="#24463a"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 28l3-9L22 4l6 6L13 25z' fill='%231f3f8f'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body class="load">
+<canvas id="c" aria-label="A classroom desk with two pens on it"></canvas>
+<div id="ui">
+  <nav id="top"><button id="home" class="round" aria-label="Back to the start">&#8592;</button><button id="snd" class="round" aria-label="Sound" aria-pressed="true"></button></nav>
+  <section id="title" class="scr"><div class="slip"><button class="go" id="play">Play</button><button class="go alt" id="two">Two players</button><button class="link" id="dress">Change my student</button></div></section>
+  <section id="label" class="scr" aria-label="Your student"><form class="nb" autocomplete="off"><h2 id="lh">Name label</h2><label class="ln"><span>Name</span><input id="nm" maxlength="12" spellcheck="false"></label><div class="ln stat"><span>Class</span><b>7-B</b><span>Bench</span><b>Last</b></div><div id="opts"></div><div class="row"><button type="button" class="go alt" id="mix">Surprise me</button><button type="submit" class="go" id="me">That&rsquo;s me</button></div></form></section>
+  <section id="reg" class="scr" aria-label="Choose a rival"><div class="nb wide"><h2>Attendance register</h2><p class="sub">Beat a classmate to call the next name.</p><ol id="rl"></ol></div></section>
+  <section id="card" class="scr" aria-label="Choose a pen"><div class="nb"><p class="sub" id="cw"></p><h2 id="cn"></h2><p id="ct"></p><div id="cm"></div><div class="pow"><b id="cp"></b><span id="cd"></span></div><div class="row"><button class="go alt sq" id="prev" aria-label="Previous pen">&#8249;</button><button class="go" id="take">Take this pen</button><button class="go alt sq" id="next" aria-label="Next pen">&#8250;</button></div></div></section>
+  <section id="hud" class="scr"><div class="tag you"><img id="pa" alt=""><div><b id="na"></b><i id="sa"></i></div></div><div class="tag foe"><div><b id="nb"></b><i id="sb"></i></div><img id="pb" alt=""></div><p id="eye" role="status"></p><p id="hint" role="status"></p><div id="tools"><button id="ball" aria-pressed="false" aria-label="Throw a paper ball"><i></i><span>Throw</span></button><button id="feed" aria-label="Offer a samosa"><i></i><span>Bribe</span></button><button id="five" aria-label="High five"><i></i><span>Hi-five</span></button></div><button id="pw"><b></b><span></span></button></section>
+  <div id="say" aria-live="polite"></div><div id="big" aria-live="assertive"></div>
+  <section id="end" class="scr" aria-label="Result"><div class="nb"><h2 id="eh"></h2><table id="et"></table><p id="er"></p><div class="row"><button class="go alt" id="again">Same again</button><button class="go" id="on">Next</button></div></div></section>
+</div>
+<div id="wait"><p>Taking attendance</p><i><b></b></i></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
